@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "istiqama-509808"
+  },
+  "targets": {
+    "istiqama-509808": {
+      "hosting": {
+        "portfolio": [
+          "baraa-abualrob-portfolio"
+        ]
+      }
+    }
+  }
+}
