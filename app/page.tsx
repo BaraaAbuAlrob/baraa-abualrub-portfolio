@@ -112,8 +112,8 @@ export default function Home() {
         <a className="contact-channel" href="https://wa.me/972566040930" target="_blank" rel="noreferrer"><SocialIcon name="whatsapp"/><span><small>WhatsApp</small><strong>+972 56 604 0930</strong></span><b>↗</b></a>
         <a className="contact-channel" href="https://www.instagram.com/eng.baraa.abualrob/" target="_blank" rel="noreferrer"><SocialIcon name="instagram"/><span><small>Instagram</small><strong>@eng.baraa.abualrob</strong></span><b>↗</b></a>
         <a className="contact-channel" href="https://www.facebook.com/baraa.ahmad.abualrob" target="_blank" rel="noreferrer"><SocialIcon name="facebook"/><span><small>Facebook</small><strong>Baraa Ahmad Abualrob</strong></span><b>↗</b></a>
-        <a className="contact-channel" href="https://github.com/BaraaAbuAlrob" target="_blank" rel="noreferrer"><SocialIcon name="github"/><span><small>GitHub</small><strong>@BaraaAbuAlrob</strong></span><b>↗</b></a>
-        <a className="contact-channel" href="https://www.linkedin.com/in/baraa-abualrob/" target="_blank" rel="noreferrer"><SocialIcon name="linkedin"/><span><small>LinkedIn</small><strong>Baraa AbuAlrob</strong></span><b>↗</b></a>
+        <a className="contact-channel" href="https://github.com/BaraaAbuAlrob" target="_blank" rel="noreferrer"><SocialIcon name="github"/><span><small>GitHub</small><strong>Baraa AbuAlrub</strong></span><b>↗</b></a>
+        <a className="contact-channel" href="https://www.linkedin.com/in/baraa-abualrob/" target="_blank" rel="noreferrer"><SocialIcon name="linkedin"/><span><small>LinkedIn</small><strong>Baraa AbuAlrub</strong></span><b>↗</b></a>
       </div></div></section>
     </main>
     <footer className="footer section-wrap"><a className="brand" href="#home"><span className="brand-mark">B<span>.</span></span><span className="brand-name">BARAA<span>ABUALRUB</span></span></a><span>DESIGNED & BUILT WITH INTENTION</span><span>© {year} BARAA ABU AL-RUB</span><a href="#home" className="back-top" aria-label="Back to top">↑</a></footer>

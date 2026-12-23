@@ -3,12 +3,12 @@ import './globals.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://baraa-abualrob-portfolio.web.app'),
-  title: 'Baraa Abu Al-rub — Mobile Developer',
-  description: 'Selected mobile apps, Android projects, and product work by Baraa Abu Al-rub.',
+  title: 'Baraa AbuAlrub — Mobile Developer',
+  description: 'Selected mobile apps, Android projects, and product work by Baraa AbuAlrub.',
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
-    title: 'Baraa Abu Al-rub — Mobile Developer',
+    title: 'Baraa AbuAlrub — Mobile Developer',
     description: 'Selected work, engineering experience, and a little about how I build.',
     url: 'https://baraa-abualrob-portfolio.web.app/',
     images: ['/assets/baraa.jpg'],
