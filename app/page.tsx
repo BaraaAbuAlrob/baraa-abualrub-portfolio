@@ -5,13 +5,13 @@ import { useEffect, useMemo, useState } from 'react';
 type Kind = 'flutter' | 'android';
 type SocialName = 'email' | 'whatsapp' | 'instagram' | 'facebook' | 'github' | 'linkedin';
 function SocialIcon({name}:{name:SocialName}) {
-  const common={viewBox:'0 0 24 24',fill:'none',stroke:'currentColor',strokeWidth:1.8,strokeLinecap:'round' as const,strokeLinejoin:'round' as const,'aria-hidden':true as const};
+  const common={viewBox:'0 0 24 24',fill:'none',stroke:'currentColor',strokeWidth:2.15,strokeLinecap:'round' as const,strokeLinejoin:'round' as const,className:`social-icon social-icon-${name}`,'aria-hidden':true as const};
   if(name==='email') return <svg {...common}><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>;
   if(name==='whatsapp') return <svg {...common}><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20l1.2-4.1A8.5 8.5 0 1 1 20 11.5Z"/><path d="M8.2 7.7c-.3.4-.5.8-.5 1.3 0 2.4 3.5 5.8 5.9 6.1.6.1 1.1-.1 1.5-.5l.7-.8-2.2-1.5-1 .9c-1-.4-2.2-1.5-2.7-2.5l.8-1.1-1.5-2.1z"/></svg>;
   if(name==='instagram') return <svg {...common}><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.7" r=".8" fill="currentColor" stroke="none"/></svg>;
   if(name==='facebook') return <svg {...common}><path d="M14.5 21v-8h2.8l.4-3.2h-3.2V7.7c0-.9.3-1.5 1.6-1.5h1.7V3.3c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v2.1H8V13h2.8v8z" fill="currentColor" stroke="none"/></svg>;
   if(name==='github') return <svg {...common}><path d="M9 19c-4.4 1.4-4.4-2.2-6.2-2.7M15 21v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.5 6a4.3 4.3 0 0 0-.1-3.2S17.4 2.5 15 4a11 11 0 0 0-6 0C6.6 2.5 5.6 2.8 5.6 2.8A4.3 4.3 0 0 0 5.5 6 4.7 4.7 0 0 0 4.3 9.3c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 17.6V21"/><path d="M9 21v-2"/></svg>;
-  return <svg {...common}><path d="M4 9v11M4 4v.1M9 20v-6.2a4 4 0 0 1 8 0V20M9 10v10"/><rect x="2.5" y="2.5" width="19" height="19" rx="2"/></svg>;
+  return <svg {...common}><rect x="2.5" y="2.5" width="19" height="19" rx="2.5"/><path d="M7.2 10v7M7.2 7.2v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4" strokeWidth="2.5"/></svg>;
 }
 type Project = {
   name: string; kind: Kind; production?: boolean; featured?: boolean;
