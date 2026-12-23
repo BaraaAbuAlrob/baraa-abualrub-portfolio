@@ -11,14 +11,14 @@ export const metadata: Metadata = {
     title: 'Baraa AbuAlrub — Mobile Developer',
     description: 'Selected work, engineering experience, and a little about how I build.',
     url: 'https://baraa-abualrob-portfolio.web.app/',
-    images: ['/assets/baraa.jpg'],
+    images: ['/assets/baraa.webp'],
   },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return <html lang="en" dir="ltr"><head>
     <meta name="theme-color" content="#080b12" />
-    <link rel="icon" href="/assets/github-avatar.jpg" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
